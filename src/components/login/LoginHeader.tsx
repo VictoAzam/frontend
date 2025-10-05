@@ -1,8 +1,15 @@
-type Props = { children?: React.ReactNode };
+import { cn } from "@/lib/utils";
 
-export function LoginHeader({ children }: Props) {
+type Props = { children?: React.ReactNode; className?: string };
+
+export function LoginHeader({ children, className }: Props) {
   return (
-    <header className="w-full flex items-center justify-start p-10 gap-2">
+    <header
+      className={cn(
+        "w-full flex items-center justify-start px-4 py-4",
+        className
+      )}
+    >
       {children}
     </header>
   );
