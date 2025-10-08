@@ -16,11 +16,11 @@ export default function Home() {
   return (
     <LoginBackground>
       <LoginHeader className="hidden md:flex px-8 pt-6">
-        <div className="flex items-center gap-3">
-          <img src="/images/logo.png" alt="Comeat" className="h-10 w-auto" />
-          <div>
+        <div className="flex items-start gap-3">
+          <img src="/images/logo.png" alt="Comeat" className="h-16 w-auto" />
+          <div className="flex flex-col justify-start">
             <div className="text-4xl font-medium">Comeat</div>
-            <div className="text-xs font-normal">Seu app de feiras</div>
+            <div className="text-xs font-normal ml-0.5">Seu app de feiras</div>
           </div>
         </div>
       </LoginHeader>
@@ -28,10 +28,12 @@ export default function Home() {
       <section className="md:hidden bg-background rounded-b-[64px] px-4 pt-6 pb-4">
         <div className="flex flex-col items-center gap-3">
           <div className="flex items-center gap-2">
-            <img src="/images/logo.png" alt="Comeat" className="h-7 w-auto" />
+            <img src="/images/logo.png" alt="Comeat" className="h-10 w-auto" />
             <div className="text-center">
               <div className="text-xl font-medium leading-none">Comeat</div>
-              <div className="text-[10px] font-semibold">Seu app de feiras</div>
+              <div className="text-[10px] font-semibold ml-2">
+                Seu app de feiras
+              </div>
             </div>
           </div>
           <div className="flex justify-center">
